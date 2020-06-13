@@ -12,8 +12,9 @@ In contrast to multiple tag like `lgbtq`, `children`, `religion`, ... one more g
 
 **Keys:**<br>
 (All keys are prepended with `audience:`-namespace.)
-- `queer`
 - `youth`
+- `queer`
+- `bpoc`
 - `trans`
 - `inter`
 - `sexuality:bi`
