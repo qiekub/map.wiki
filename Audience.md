@@ -30,7 +30,7 @@ In contrast to multiple tag like `lgbtq`, `children`, `religion`, ... one more g
 - `women`
 
 **Values:**
-- only
-- primary
-- welcome
-- no
+- `only`
+- `primary`
+- `welcome`
+- `no`
