@@ -17,7 +17,7 @@ In contrast to multiple tag like `lgbtq`, `children`, `religion`, ... one more g
 - `trans`
 - `inter`
 - `sexuality:bi`
-- `sexuality:lesbian` (Is this already defined in `audience:sexuality:gay`?)
+- `sexuality:lesbian` (Is this already defined in `audience:sexuality:gay` with a combination of `women`?)
 - `sexuality:gay`
 - `allies` (Should this have sub-keys?)
 - `cis`
