@@ -41,7 +41,7 @@ We display the following tags on our map:
 <br>
 
 The tags `lgbtq`, `gay`, `community_centre`, `type`, `sauna`, `club`, `audience` and `gayfriendly`
- are internally also saved as more general `audience` tag. (See: [Audience-Tag](https://github.com/qiekub/map/wiki/Audience-Tag))
+ are internally also saved as more general `audience` tag. (See: [Audience](https://github.com/qiekub/map/wiki/Audience))
 
 ***
 
