@@ -25,11 +25,9 @@ _(The current implementation can be found here: https://github.com/qiekub/api/bl
 ### urls that change rarely and are mostly unique (not neccessarly unique!)
 (score: 4)
 - wikipedia
-
 - website
 - facebook
 - twitter
-
 - phonenumber
 - email
 - contact:???
@@ -48,12 +46,10 @@ _(The current implementation can be found here: https://github.com/qiekub/api/bl
 - mapillary
 - flickr
 - url
-
 - int_ref // international
 - nat_ref // national
 - reg_ref // regional
 - loc_ref // local
-
 - icn_ref // international cycle route
 - ncn_ref // national cycle route
 - rcn_ref // regional cycle route
