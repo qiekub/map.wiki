@@ -10,6 +10,8 @@ Use OpenSteetMap to add more advanced information.
 
 ## Adding on OpenSteetMap
 
+Visit [opensteetmap.org](https://www.openstreetmap.org/) to add a new place.
+
 We daily load all changes from OpenSteetMap that have a variation of the tags `lgbtq`, `gay` or `fetish`. <br>
 
 We display the following tags on our map:
