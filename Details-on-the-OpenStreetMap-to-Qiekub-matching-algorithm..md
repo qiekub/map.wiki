@@ -1,3 +1,7 @@
+**TLDR:** Add as many permanent tags as possible to OpenStreetMap.
+
+***
+
 ## How we match places from different sources (eg. OpenStreetMap).
 
 If possible, use the following list to find a matching place.
