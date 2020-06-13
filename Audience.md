@@ -1,4 +1,4 @@
-# Audience Namespace/Tag
+# Audience Namespace / Tag
 
 ### Problem:
 The current `lgbtq`-tag is limited and used in different variations.
