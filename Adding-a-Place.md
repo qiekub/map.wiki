@@ -1,7 +1,7 @@
 You can add a new place to the QueerMap by either using the form on [map.qiekub.org](https://map.qiekub.org/), or by adding a place to [OpenSteetMap](https://www.openstreetmap.org/) itself.
 
 ## Adding on Qiekub
-Visit [map.qiekub.org](https://map.qiekub.org/) to add a new place.
+Visit [map.qiekub.org/add](https://map.qiekub.org/add/) to add a new place.
 
 You'll be guided through adding and editing with a few simple questions.<br>
 Use OpenSteetMap to add more advanced information.
